@@ -1,0 +1,126 @@
+{
+  "project_info": {
+    "project_number": "686680526318",
+    "project_id": "karm-delivery",
+    "storage_bucket": "karm-delivery.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:686680526318:android:f4385d959ad673666cd2ff",
+        "android_client_info": {
+          "package_name": "com.karm.restaurant_food_partners"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "686680526318-fmgegq2ll955prbeta8pnmunjldtsv4o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD0SC9i0Mny-eDul6uVbrWFaVWMsJpZBkE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "686680526318-fmgegq2ll955prbeta8pnmunjldtsv4o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "686680526318-kmf5j3vut8kevj0gf6b8aimi9qkfqdhf.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "net.karm.food"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:686680526318:android:17b39dac288b1e376cd2ff",
+        "android_client_info": {
+          "package_name": "com.karmapp.karm_delivery"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "686680526318-fmgegq2ll955prbeta8pnmunjldtsv4o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD0SC9i0Mny-eDul6uVbrWFaVWMsJpZBkE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "686680526318-fmgegq2ll955prbeta8pnmunjldtsv4o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "686680526318-kmf5j3vut8kevj0gf6b8aimi9qkfqdhf.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "net.karm.food"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:686680526318:android:659a611e3864d4c16cd2ff",
+        "android_client_info": {
+          "package_name": "net.karm.food"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "686680526318-1fm4krq0eellf877kn51m8n02485fk8p.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "net.karm.food",
+            "certificate_hash": "a971c33b5f60bdb79433b3b03e6264b088c97de9"
+          }
+        },
+        {
+          "client_id": "686680526318-fmgegq2ll955prbeta8pnmunjldtsv4o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD0SC9i0Mny-eDul6uVbrWFaVWMsJpZBkE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "686680526318-fmgegq2ll955prbeta8pnmunjldtsv4o.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "686680526318-kmf5j3vut8kevj0gf6b8aimi9qkfqdhf.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "net.karm.food"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
